@@ -15,6 +15,10 @@ I'm revisiting and strengthening my Python programming skills by solving problem
 - Python basics
 - Variables and data types
 - Strings
+- Lists and Tupules
+- Conditionals
+- Loops
+- Function and recursion
 
 🚀 Learning Approach
 
@@ -29,6 +33,8 @@ I'm revisiting and strengthening my Python programming skills by solving problem
 | Day | Focus | Status |
 |---|---|---|
 | Day 01 | Variables, Datatypes and strings | ✅ Completed |
+| Day 02 | Lists and Tupules, Conditionals, Loops, Function and recursion | ✅ Completed |
+
 
 This repository is a record of my programming journey. My goal is not just to write code but to understand concepts, improve my logic, and become a better programmer one day at a time.
 
